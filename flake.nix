@@ -17,6 +17,7 @@
 			inherit
 				(pkgs)
 				foot
+				kitty
 				waybar
 				nemo
 				;
@@ -35,12 +36,12 @@
 		}));
 	in {
 		packages.${system} = {
-			default = wrappers.lib.wrapPackage ({ ... }: {
+			default = pkgs.lib.makeOverridable mkWrapper {
 				inherit pkgs;
 				package = pkgs.hyprland;
 				env."HYPRLAND_ROOT" = ./.;
 				flags."--config" = ./hyprland.lua;
-			});
+			};
 		};
 	};
 }
