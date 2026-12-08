@@ -1,13 +1,4 @@
-local hyprRoot
-local modules
-
-if os.getenv("HYPRLAND_ROOT") then
-	hyprRoot = os.getenv("HYPRLAND_ROOT")
-else
-	hyprRoot = os.getenv("Home") .. "/.config/hypr"
-end
-
-modules = hyrpRoot .. "/modules"
+local modules = HyprRoot .. "/modules"
 
 local p = io.popen('find -L "' .. modules .. '" -name "*.lua" -type f | sort')
 if not p then

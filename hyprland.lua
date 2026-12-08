@@ -1,12 +1,12 @@
 local handle = io.popen("hostname")
-Hostname = "unknown"
+Hostname = "default"
 
 if handle then
 	local result = handle:read("*l")
 	handle:close()
 	
 	if result then
-		Hostname = result:gsub("%s+". "")
+		Hostname = result:gsub("%s+", "")
 	end
 end
 
