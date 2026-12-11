@@ -45,3 +45,16 @@ hl.config({
 		no_donation_nag = true,
 	},
 })
+
+hl.config({
+	dwindle = {
+		preserve_split = true,
+	},
+})
+
+hl.config({
+	misc = {
+		force_default_wallpaper = 2, -- set to 0 or 1 to disable anime wallpaper
+		disable_hyprland_logo = false,
+	},
+})

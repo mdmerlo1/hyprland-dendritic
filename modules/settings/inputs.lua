@@ -12,3 +12,9 @@ hl.config({
 		kb_layout = "us",
 	}
 })
+
+hl.gesture({
+	fingers  = 3,
+	direction = "horizontal",
+	action   = "workspace"
+})
