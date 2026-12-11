@@ -1,3 +1,5 @@
+package.path = HyprRoot .. "/?.lua;" .. HyprRoot .. "/?/ init.lua;" .. package.path
+
 local modules = HyprRoot .. "/modules"
 
 local p = io.popen('find -L "' .. modules .. '" -name "*.lua" -type f | sort')
@@ -10,7 +12,7 @@ for path in p:lines() do
 	if not ok then
 		hl.notification.create({
 			text = "autoload: " .. path .. "\n" .. tostring(error),
-			timeout = 8000,
+			timeout = 10000,
 			icon = "warning",
 		})
 	end
