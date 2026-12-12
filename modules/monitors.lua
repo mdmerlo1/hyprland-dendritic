@@ -1,3 +1,7 @@
+----------------
+--- MONITORS ---
+----------------
+
 if Hostname == "koopa" then
 	hl.monitor({
 		output = "eDP-1",

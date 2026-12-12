@@ -1,3 +1,7 @@
+--------------
+--- KINOKO ---
+--------------
+
 return {
 	name = "kinoko",
 	black = {

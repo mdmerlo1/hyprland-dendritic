@@ -19,6 +19,12 @@
 				foot
 				kitty
 				waybar
+				hyprpaper
+				hypridle
+				hyprlock
+				hyprshot
+				mako
+				capitaine-cursors
 				nemo
 				;
 		};

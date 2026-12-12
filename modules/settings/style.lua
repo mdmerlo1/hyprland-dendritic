@@ -1,4 +1,7 @@
--- Imports Kinoko colors
+---------------------
+--- LOOK AND FEEL ---
+---------------------
+
 local knk = require("modules.kinoko")
 
 hl.config({
