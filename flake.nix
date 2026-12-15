@@ -19,7 +19,6 @@
 				foot
 				kitty
 				waybar
-				hyprpaper
 				hypridle
 				hyprlock
 				hyprshot
