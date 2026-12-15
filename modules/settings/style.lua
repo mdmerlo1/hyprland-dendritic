@@ -57,7 +57,7 @@ hl.config({
 
 hl.config({
 	misc = {
-		force_default_wallpaper = 2, -- set to 0 or 1 to disable anime wallpaper
-		disable_hyprland_logo = false,
+		force_default_wallpaper = 0, -- set to 0 or 1 to disable anime wallpaper
+		disable_hyprland_logo = true,
 	},
 })
