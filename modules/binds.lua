@@ -6,8 +6,8 @@ local mainMod = "SUPER"
 
 hl.bind(mainMod .. " + return", hl.dsp.exec_cmd("kitty"))
 -- hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("discord"))
--- hl.bind(mainMod .. " + F", hl.dsp.exec_cmd("zen"))
--- hl.bind(mainMod .. " + SHIFT + F", hl.dsp.exec_cmd("zen --private-window"))
+hl.bind(mainMod .. " + F", hl.dsp.exec_cmd("zen-beta"))
+hl.bind(mainMod .. " + SHIFT + F", hl.dsp.exec_cmd("zen-beta --private-window"))
 hl.bind(mainMod .. " + M", hl.dsp.exit())
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
