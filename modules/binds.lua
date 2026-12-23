@@ -31,6 +31,9 @@ for i = 1, 10 do
 	hl.bind(mainMod .. " + SHIFT + " .. key,	hl.dsp.window.move({ workspace = i }))
 end
 
+-- Laptop multimedia keys
+hl.bind("Print", hl.dsp.exec_cmd("hyprshot -m output -o ~/screenshots"))
+
 -- Move/resize windows with mainMod + LMB/RMBand dragging
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(),   { mouse = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
