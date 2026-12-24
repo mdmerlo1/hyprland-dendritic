@@ -16,7 +16,6 @@
 		runtimePkgsDefault = {
 			inherit
 				(pkgs)
-				foot
 				kitty
 				waybar
 				hypridle
@@ -24,7 +23,6 @@
 				hyprshot
 				mako
 				capitaine-cursors
-				nemo
 				;
 		};
 
